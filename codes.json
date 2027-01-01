@@ -1,4 +1,6 @@
 {
+  "last_scan": "Not scanned yet",
   "codes": [],
-  "_instructions": "Add your own verified codes here if the Google Sheet is unavailable. Each item needs code, reward, status (Active or Expired), and dateAdded. Empty by default so no fake working codes are shown."
+  "expired": [],
+  "note": "No verified codes have been added yet."
 }
